@@ -91,7 +91,7 @@ vim.api.nvim_set_hl(0, hl_selected, { link = "PmenuSel", default = true })
 
 -- Hidden highlight group for hiding the original cursor during preedit;
 -- Do not override this highlight group in your config.
-vim.api.nvim_set_hl(0, hl_hidden, { blend = 100, default = true })
+vim.api.nvim_set_hl(0, hl_hidden, { reverse = true, blend = 100, default = true })
 
 ---@class ImeContext
 ---@field entered_preedit_block boolean
