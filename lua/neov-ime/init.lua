@@ -193,7 +193,7 @@ ime_context.update_extmark_position = function()
       {
         id = ime_context.extmark_state.extmark_id,
         virt_text = ime_context.extmark_state.virt_text,
-        virt_text_pos = "overlay",
+        virt_text_pos = "inline",
         hl_mode = "combine",
       }
     )
